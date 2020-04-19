@@ -7,5 +7,5 @@
 - 화면 이미지
 
 ### 개발 규칙
-- [Commit rule](https://github.com/sewonkimm/MojimojiMemoji/wiki/commit-rule)
+- [Commit convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/commit-convention)
 - [CSS convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/css-convention)
