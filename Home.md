@@ -1,1 +1,2 @@
-# MojimojiMemoji 모지모지메모지 Wiki
+# MojimojiMemoji Wiki
+웨일 브라우저 확장앱🐋 모지모지메모지📝wiki입니다~
