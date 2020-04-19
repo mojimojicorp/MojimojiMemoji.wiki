@@ -1,4 +1,4 @@
-1. 기본 규칙
+1. 기본 규칙  
 [Prefix] #issue_number 제목
 
 2. Prefix 종류  
