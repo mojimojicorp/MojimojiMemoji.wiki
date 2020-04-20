@@ -5,8 +5,13 @@
 
 ### 기획
 - 화면 이미지
+- 기술 스택
 
 ### 개발 규칙
 - [Branch naming](https://github.com/sewonkimm/MojimojiMemoji/wiki/branch-naming)
 - [Commit convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/commit-convention)
 - [CSS convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/css-convention)
+
+### 개발
+- [Eslint, Prettier](https://github.com/sewonkimm/MojimojiMemoji/wiki/Eslint,-Prettier-%EC%A0%81%EC%9A%A9)
+- Folder structure
