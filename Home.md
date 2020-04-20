@@ -5,7 +5,7 @@
 
 ### 기획
 - 화면 이미지
-- 기술 스택
+- [기술 스택](https://github.com/sewonkimm/MojimojiMemoji/wiki/Tech-stack)
 
 ### 개발 규칙
 - [Branch naming](https://github.com/sewonkimm/MojimojiMemoji/wiki/branch-naming)
