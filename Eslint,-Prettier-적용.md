@@ -5,6 +5,9 @@
 ```sh
 npm i -D --save-exact eslint eslint-config-airbnb eslint-config-airbnb-typescript eslint-config-prettier eslint-config-react-app eslint-import-resolver-typescript eslint-loader eslint-plugin-flowtype eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-react-hooks babel-eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
 ```
+
+- Airbnb 규칙 적용
+- `eslint-config-airbnb`와 `eslint-config-airbnb-base`중 react 관련 규칙이 모두 들어있는 `eslint-config-airbnb` 설치
 　
 
 　
