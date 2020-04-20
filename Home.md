@@ -7,5 +7,6 @@
 - 화면 이미지
 
 ### 개발 규칙
+- [Branch naming](https://github.com/sewonkimm/MojimojiMemoji/wiki/branch-naming)
 - [Commit convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/commit-convention)
 - [CSS convention](https://github.com/sewonkimm/MojimojiMemoji/wiki/css-convention)
