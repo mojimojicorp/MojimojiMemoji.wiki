@@ -4,7 +4,7 @@
 ## Quick navigation🧭
 
 ### 기획
-- Prototye
+- [Prototye](https://github.com/mojimojicorp/MojimojiMemoji/wiki/UI-prototype)
 - [기술 스택](https://github.com/sewonkimm/MojimojiMemoji/wiki/Tech-stack)
 
 ### 개발 규칙
