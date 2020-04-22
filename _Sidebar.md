@@ -1,7 +1,7 @@
 - [Home](https://github.com/sewonkimm/MojimojiMemoji/wiki)
 
 - [기획](https://github.com/sewonkimm/MojimojiMemoji/wiki#%EA%B8%B0%ED%9A%8D)
-    - Prototype
+    - [Prototye](https://github.com/mojimojicorp/MojimojiMemoji/wiki/UI-prototype)
     - [기술 스택](https://github.com/sewonkimm/MojimojiMemoji/wiki/Tech-stack)
 
 - [개발 규칙](https://github.com/sewonkimm/MojimojiMemoji/wiki#%EA%B8%B0%ED%9A%8D)
