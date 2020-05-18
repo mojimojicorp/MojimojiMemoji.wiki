@@ -7,3 +7,6 @@
 
 - 수정 UI
 ![image2](https://user-images.githubusercontent.com/30452963/81812951-ceac8300-9561-11ea-9d7e-7848f72c5418.png)
+
+- 아이콘 수정
+[issue #34](https://github.com/mojimojicorp/MojimojiMemoji/issues/34)
