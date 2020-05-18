@@ -5,6 +5,7 @@
 
 ### 기획
 - [Prototye](https://github.com/mojimojicorp/MojimojiMemoji/wiki/UI-prototype)
+- [화면 기획서](https://github.com/mojimojicorp/MojimojiMemoji/wiki/)
 - [기술 스택](https://github.com/sewonkimm/MojimojiMemoji/wiki/Tech-stack)
 
 ### 개발 규칙
